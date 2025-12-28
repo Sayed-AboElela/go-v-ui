@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | GO-V Studios</title>
+    <meta name="description"
+        content="Explore our portfolio of architectural and interior design projects. From residential to commercial, discover GO-V Studios' work across the MENA region.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Projects | GO-V Studios">
+    <meta property="og:description"
+        content="Explore our portfolio of architectural and interior design projects across the MENA region.">
+    <meta property="og:image" content="assets/images/hero-slider-image.png">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="assets/fonts/nexa/Nexa-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="assets/images/hero-slider-image.png" as="image">
+
+    <link rel="stylesheet" href="css/custom-glass.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/compat.css">
+</head>
+
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+    <!-- Header (Floating Pill Design) -->
+    <header class="fixed top-0 left-0 w-full z-50 pt-lg transition-all duration-300" data-header>
+        <div class="container flex justify-center">
+            <nav
+                class="navbar backdrop-blur-sm rounded-2xl flex items-center justify-between gap-md md:gap-xl lg:gap-3xl shadow-lg border border-white/10 w-full max-w-6xl">
+                <!-- Logo -->
+                <div class="flex items-center gap-sm">
+                    <a href="index.html">
+                        <img src="assets/images/main-logo.svg" alt="GO-V Studios Logo" />
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <ul class="menu hide-mobile">
+                    <li class="menu-item"><a href="index.html">Home</a></li>
+                    <li class="menu-item"><a href="about.html">About Us</a></li>
+                    <li class="menu-item"><a href="services.html">Services</a></li>
+                    <li class="menu-item current-menu-item"><a href="projects.html">Projects</a></li>
+                    <li class="menu-item"><a href="contact-us.html">Contact Us</a></li>
+                    <li class="menu-item menu-item-dropdown">
+                        <button class="dropdown-toggle flex items-center gap-xs text-white font-bold"
+                            aria-expanded="false" aria-haspopup="true">
+                            Language
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">English</a></li>
+                            <li><a href="index-ar.html">العربية</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Social Icons / Mobile Toggle -->
+                <div class="flex items-center gap-lg">
+                    <!-- Socials (Desktop) -->
+                    <div class="flex gap-md hide-mobile">
+                        <a href="#" aria-label="Facebook"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/facebook.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/instagram.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/linkedin.svg" alt="" aria-hidden="true" />
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="hide-desktop text-white" data-menu-toggle aria-expanded="false"
+                        aria-label="Toggle menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu Dropdown -->
+            <div class="hide-desktop hidden bg-black/95 absolute top-[calc(var(--space-lg)+80px)] left-0 w-full p-lg shadow-lg border-t border-white/10"
+                data-mobile-menu>
+                <ul class="flex flex-col gap-md text-center">
+                    <li><a href="index.html" class="text-lg text-white">Home</a></li>
+                    <li><a href="about.html" class="text-lg text-white">About Us</a></li>
+                    <li><a href="services.html" class="text-lg text-white">Services</a></li>
+                    <li><a href="projects.html" class="text-lg text-primary">Projects</a></li>
+                    <li><a href="contact-us.html" class="text-lg text-white">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Projects Hero Section -->
+        <section class="projects-hero">
+            <div class="container">
+                <h1 class="projects-hero-title">Explore our Projects</h1>
+            </div>
+        </section>
+
+        <!-- Featured Video Section -->
+        <section class="projects-video-section">
+            <div class="container">
+                <div class="projects-video-wrapper glass-panel">
+                    <video id="projects-video" class="projects-video" poster="assets/images/hero-slider-image.png"
+                        preload="metadata">
+                        <source src="assets/videos/showreel.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <!-- Custom Video Controls -->
+                    <div class="video-controls">
+                        <!-- Volume Control -->
+                        <div class="video-controls-top">
+                            <div class="volume-control">
+                                <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.1"
+                                    value="1">
+                                <button class="video-control-btn volume-btn" id="volume-btn" aria-label="Toggle mute">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="volume-on">
+                                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="volume-off hidden">
+                                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                        <line x1="23" y1="9" x2="17" y2="15"></line>
+                                        <line x1="17" y1="9" x2="23" y2="15"></line>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Center Play Controls -->
+                        <div class="video-controls-center">
+                            <button class="video-control-btn rewind-btn" id="rewind-btn" aria-label="Rewind 10 seconds">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="8"
+                                        stroke="none">10</text>
+                                    <path d="M16 8l-4-4-4 4"></path>
+                                </svg>
+                            </button>
+                            <button class="video-control-btn play-btn" id="play-btn" aria-label="Play/Pause">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="currentColor" class="play-icon">
+                                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="currentColor" class="pause-icon hidden">
+                                    <rect x="6" y="4" width="4" height="16"></rect>
+                                    <rect x="14" y="4" width="4" height="16"></rect>
+                                </svg>
+                            </button>
+                            <button class="video-control-btn forward-btn" id="forward-btn"
+                                aria-label="Forward 10 seconds">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="8"
+                                        stroke="none">10</text>
+                                    <path d="M8 16l4 4 4-4"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="video-controls-bottom">
+                            <span class="video-time" id="current-time">0:00</span>
+                            <div class="progress-bar-wrapper" id="progress-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-filled" id="progress-filled"></div>
+                                    <div class="progress-handle" id="progress-handle"></div>
+                                </div>
+                            </div>
+                            <span class="video-time" id="duration">0:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Filter & Grid Section -->
+        <section class="projects-section">
+            <div class="container">
+                <!-- Category Filters -->
+                <div class="projects-filters" id="projects-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="residential">Residential</button>
+                    <button class="filter-btn" data-filter="offices">Offices</button>
+                    <button class="filter-btn" data-filter="factories">Factories</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="booths">Booths</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="commercial">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="La Moon Cafe interior design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">La Moon Cafe</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Riyadh, Saudi Arabia
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="residential">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="Royal Villa design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">Royal Villa</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Jeddah, Saudi Arabia
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="offices">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="Tech Hub Office design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">Tech Hub Office</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Dubai, UAE
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 4 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="events">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="NEOM Expo design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">NEOM Expo</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                NEOM, Saudi Arabia
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 5 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="commercial">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="Sunset Restaurant design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">Sunset Restaurant</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Cairo, Egypt
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 6 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5"
+                        data-category="booths">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="Exhibition Booth design"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">Exhibition Booth</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Riyadh, Saudi Arabia
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                View Project
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Pagination -->
+                <div class="projects-pagination" id="projects-pagination">
+                    <button class="pagination-btn pagination-prev" id="pagination-prev" aria-label="Previous page"
+                        disabled>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="pagination-btn pagination-next" id="pagination-next" aria-label="Next page">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand/Logo -->
+                <div class="footer-brand">
+                    <img src="assets/images/footer-logo.svg" alt="GO-V Studios" class="footer-logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <div class="footer-links-grid">
+                        <div class="footer-links-col">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About Us</a>
+                            <a href="services.html">Services</a>
+                        </div>
+                        <div class="footer-links-col">
+                            <a href="projects.html">Projects</a>
+                            <a href="about.html#team">Team</a>
+                            <a href="contact-us.html">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li><span class="contact-label">KSA :</span> +966 53 403 5546</li>
+                        <li><span class="contact-label">Egypt :</span> +20 111 789 0341</li>
+                        <li><span class="contact-label">Mail :</span> info@govstudios.com</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-social">
+                    <h4 class="footer-heading">Social</h4>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 GO-V Studios | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+        class="scroll-top-btn btn bg-primary text-white rounded-full fixed hidden z-50 flex items-center justify-center shadow-lg hover:bg-white hover:text-primary transition-colors"
+        data-scroll-top aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

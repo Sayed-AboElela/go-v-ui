@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neom Projects | GO-V Studios</title>
+  <meta name="description"
+    content="Explore the NEOM mega project by GO-V Studios - innovative architectural designs and immersive experiences for Saudi Arabia's vision of the future." />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Neom Projects | GO-V Studios" />
+  <meta property="og:description" content="Explore the NEOM mega project." />
+  <meta property="og:image" content="assets/images/projects/neom-1.jpg" />
+
+  <!-- Preload -->
+  <link rel="preload" href="assets/fonts/nexa/Nexa-Bold.ttf" as="font" type="font/ttf" crossorigin />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/compat.css" />
+</head>
+
+<body>
+  <!-- Skip to main content -->
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 pt-lg transition-all duration-300" data-header>
+    <div class="container flex justify-center">
+      <nav
+        class="navbar backdrop-blur-sm rounded-2xl flex items-center justify-between gap-md md:gap-xl lg:gap-3xl shadow-lg border border-white/10 w-full max-w-6xl">
+        <!-- Logo -->
+        <div class="flex items-center gap-sm">
+          <a href="index.html">
+            <img src="assets/images/main-logo.svg" alt="GO-V Studios Logo" />
+          </a>
+        </div>
+
+        <!-- Desktop Menu -->
+        <ul class="menu hide-mobile">
+          <li class="menu-item"><a href="index.html">Home</a></li>
+          <li class="menu-item"><a href="about.html">About Us</a></li>
+          <li class="menu-item"><a href="services.html">Services</a></li>
+          <li class="menu-item current-menu-item"><a href="projects.html">Projects</a></li>
+          <li class="menu-item"><a href="contact-us.html">Contact Us</a></li>
+          <li class="menu-item menu-item-dropdown">
+            <button class="dropdown-toggle flex items-center gap-xs text-white font-bold">
+              Language
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="index.html">English</a></li>
+              <li><a href="index-ar.html">العربية</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- Mobile Toggle -->
+        <div class="flex items-center gap-lg">
+          <div class="flex gap-md hide-mobile">
+            <!-- Social Icons Placeholder matching main theme -->
+            <a href="#"
+              class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors"><img
+                src="assets/images/icons/facebook.svg" class="w-4 h-4"></a>
+            <a href="#"
+              class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors"><img
+                src="assets/images/icons/instagram.svg" class="w-4 h-4"></a>
+            <a href="#"
+              class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors"><img
+                src="assets/images/icons/linkedin.svg" class="w-4 h-4"></a>
+          </div>
+          <button class="hide-desktop text-white" data-menu-toggle aria-expanded="false" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        class="hide-desktop hidden bg-black/95 absolute top-[calc(var(--space-lg)+80px)] left-0 w-full p-lg shadow-lg border-t border-white/10"
+        data-mobile-menu>
+        <ul class="flex flex-col gap-md text-center">
+          <li><a href="index.html" class="text-lg text-white">Home</a></li>
+          <li><a href="about.html" class="text-lg text-white">About Us</a></li>
+          <li><a href="services.html" class="text-lg text-white">Services</a></li>
+          <li><a href="projects.html" class="text-lg text-primary">Projects</a></li>
+          <li><a href="contact-us.html" class="text-lg text-white">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Top Padding for Fixed Header -->
+    <div style="height: 140px;"></div>
+
+    <!-- Hero & Carousel Section -->
+    <section class="project-details-hero">
+      <div class="container text-center">
+        <h1 class="project-details-title font-nexa">Neom Projects</h1>
+
+        <div class="project-carousel-wrapper">
+          <div class="project-carousel-container relative">
+            <!-- Slides -->
+            <div id="project-carousel-slides"
+              class="project-carousel-slides flex transition-transform duration-500 h-full">
+              <!-- Slide 1 -->
+              <div class="project-carousel-slide flex-shrink-0">
+                <img src="assets/images/hero-slider-image.png" alt="Neom Project View 1" loading="eager">
+              </div>
+              <!-- Slide 2 -->
+              <div class="project-carousel-slide flex-shrink-0">
+                <img src="assets/images/hero-slider-image.png" alt="Neom Project View 2" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Below Image -->
+          <div class="project-carousel-controls">
+            <button id="p-prev" class="carousel-nav-btn" aria-label="Previous Slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button id="p-next" class="carousel-nav-btn" aria-label="Next Slide">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Info Section -->
+    <section class="project-info-section pb-3xl">
+      <div class="container">
+        <div class="project-description mb-2xl text-center">
+          <p class="text-md text-gray-400 leading-relaxed font-light max-w-3xl mx-auto">
+            With our latest design from, we will make your employees love to come to work. We made an out door area
+            design for
+            Moovers company help to gather their employees in break in one place for giving them the opportunity for
+            more
+            communications and having fun together.
+          </p>
+        </div>
+
+        <div class="project-info-grid">
+          <!-- Card 1: Client -->
+          <div class="project-info-card">
+            <div class="project-info-icon">
+              <img src="assets/images/icons/client.svg" alt="Client Icon">
+            </div>
+            <div class="flex flex-col">
+              <span class="project-info-label">Client</span>
+              <span class="project-info-value">Moovers Company</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Area -->
+          <div class="project-info-card">
+            <div class="project-info-icon">
+              <img src="assets/images/icons/area.svg" alt="Area Icon">
+            </div>
+            <div class="flex flex-col">
+              <span class="project-info-label">Area</span>
+              <span class="project-info-value">350 m²</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Type -->
+          <div class="project-info-card">
+            <div class="project-info-icon">
+              <img src="assets/images/icons/type.svg" alt="Type Icon">
+            </div>
+            <div class="flex flex-col">
+              <span class="project-info-label">Project type</span>
+              <span class="project-info-value">Offices</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Location -->
+          <div class="project-info-card">
+            <div class="project-info-icon">
+              <img src="assets/images/icons/location.svg" alt="Location Icon">
+            </div>
+            <div class="flex flex-col">
+              <span class="project-info-label">Location</span>
+              <span class="project-info-value">Saudi Arabia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Video Section -->
+    <section class="process-section pb-3xl">
+      <div class="container">
+        <h2 class="process-section-title font-nexa">Process</h2>
+
+        <div class="process-video-wrapper paused" id="process-wrapper">
+          <video id="process-vid" class="process-video" poster="assets/images/hero-slider-image.png" playsinline>
+            <source src="assets/videos/process.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+
+          <!-- Overlay Controls -->
+          <div class="video-overlay" id="video-overlay">
+
+            <!-- Top: Volume -->
+            <div class="video-top-controls">
+              <div class="volume-pill">
+                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="1" id="vol-slider">
+                <div id="vol-icon" class="text-white">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center: Play/Skip -->
+            <div class="video-center-controls">
+              <button class="control-btn-circle" id="btn-rewind-10" aria-label="Rewind 10 Seconds">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11 19V5l-9 7 9 7zm2-14v14l9-7-9-7z" style="display:none;" />
+                  <text x="12" y="15" font-size="8" text-anchor="middle" fill="white" font-weight="bold"
+                    font-family="sans-serif">10</text>
+                  <path d="M12.5,3.2c-4.8,0-8.8,3.9-8.8,8.8h2c0-3.8,3-6.8,6.8-6.8v2.5l5.5-4L12.5,0V3.2z" fill="white"
+                    transform="translate(-2, 2)" />
+                </svg>
+              </button>
+
+              <button class="control-btn-circle control-btn-large" id="btn-play-toggle" aria-label="Play Pause">
+                <!-- Play Icon -->
+                <svg id="icon-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <!-- Pause Icon -->
+                <svg id="icon-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                  class="hidden">
+                  <rect x="6" y="4" width="4" height="16"></rect>
+                  <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+              </button>
+
+              <button class="control-btn-circle" id="btn-forward-10" aria-label="Forward 10 Seconds">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <text x="12" y="15" font-size="8" text-anchor="middle" fill="white" font-weight="bold"
+                    font-family="sans-serif">10</text>
+                  <path d="M11.5,3.2V0l-5.5,3.7l5.5,4V5.2c3.8,0,6.8,3,6.8,6.8h2C20.3,7.1,16.3,3.2,11.5,3.2z"
+                    fill="white" transform="scale(-1, 1) translate(-22, 2)" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Bottom: Timeline -->
+            <div class="video-bottom-controls">
+              <span class="video-time-text" id="time-current">0:00</span>
+              <div class="video-progress-container" id="progress-container">
+                <div class="video-progress-bar" id="progress-bar"></div>
+              </div>
+              <span class="video-time-text" id="time-remaining">-0:00</span>
+              <button id="btn-fullscreen" class="text-white hover:text-primary ml-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand/Logo -->
+        <div class="footer-brand">
+          <img src="assets/images/footer-logo.svg" alt="GO-V Studios" class="footer-logo" />
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links-grid">
+            <div class="footer-links-col">
+              <a href="index.html">Home</a>
+              <a href="about.html">About Us</a>
+              <a href="services.html">Services</a>
+            </div>
+            <div class="footer-links-col">
+              <a href="projects.html">Projects</a>
+              <a href="about.html#team">Team</a>
+              <a href="contact-us.html">Contact Us</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-contact-list">
+            <li><span class="contact-label">KSA :</span> +966 53 403 5546</li>
+            <li><span class="contact-label">Egypt :</span> +20 111 789 0341</li>
+            <li><span class="contact-label">Mail :</span> info@govstudios.com</li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-social">
+          <h4 class="footer-heading">Social</h4>
+          <div class="footer-social-icons">
+            <a href="#" class="footer-social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2025 GO-V Studios | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Page Specific Scripts
+    document.addEventListener('DOMContentLoaded', () => {
+      // Carousel Logic
+      const slidesContainer = document.getElementById('project-carousel-slides');
+      const slides = document.querySelectorAll('.project-carousel-slide');
+      const btnPrev = document.getElementById('p-prev');
+      const btnNext = document.getElementById('p-next');
+      let currentSlide = 0;
+
+      function updateSlide() {
+        slidesContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
+        if (document.documentElement.dir === 'rtl') {
+          slidesContainer.style.transform = `translateX(${currentSlide * 100}%)`;
+        }
+      }
+
+      if (btnNext && btnPrev) {
+        btnNext.addEventListener('click', () => {
+          currentSlide = (currentSlide + 1) % slides.length;
+          updateSlide();
+        });
+        btnPrev.addEventListener('click', () => {
+          currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+          updateSlide();
+        });
+      }
+
+      // Video Logic
+      const vid = document.getElementById('process-vid');
+      const wrapper = document.getElementById('process-wrapper');
+      const btnPlay = document.getElementById('btn-play-toggle');
+      const iconPlay = document.getElementById('icon-play');
+      const iconPause = document.getElementById('icon-pause');
+      const btnRewind = document.getElementById('btn-rewind-10');
+      const btnForward = document.getElementById('btn-forward-10');
+      const progressBar = document.getElementById('progress-bar');
+      const progressContainer = document.getElementById('progress-container');
+      const timeCurrent = document.getElementById('time-current');
+      const timeRemaining = document.getElementById('time-remaining');
+      const volSlider = document.getElementById('vol-slider');
+      const btnFullscreen = document.getElementById('btn-fullscreen');
+
+      function formatTime(s) {
+        if (isNaN(s)) return "0:00";
+        const m = Math.floor(Math.abs(s) / 60);
+        const sec = Math.floor(Math.abs(s) % 60);
+        return `${m}:${sec.toString().padStart(2, '0')}`;
+      }
+
+      if (vid) {
+        btnPlay.addEventListener('click', () => {
+          if (vid.paused) vid.play();
+          else vid.pause();
+        });
+
+        vid.addEventListener('play', () => {
+          wrapper.classList.remove('paused');
+          iconPlay.classList.add('hidden');
+          iconPause.classList.remove('hidden');
+        });
+
+        vid.addEventListener('pause', () => {
+          wrapper.classList.add('paused');
+          iconPlay.classList.remove('hidden');
+          iconPause.classList.add('hidden');
+        });
+
+        vid.addEventListener('timeupdate', () => {
+          if (!vid.duration) return;
+          const pct = (vid.currentTime / vid.duration) * 100;
+          progressBar.style.width = `${pct}%`;
+          timeCurrent.innerText = formatTime(vid.currentTime);
+
+          const remaining = vid.duration - vid.currentTime;
+          timeRemaining.innerText = `-${formatTime(remaining)}`;
+        });
+
+        if (btnRewind) {
+          btnRewind.addEventListener('click', () => vid.currentTime -= 10);
+        }
+        if (btnForward) {
+          btnForward.addEventListener('click', () => vid.currentTime += 10);
+        }
+
+        if (progressContainer) {
+          progressContainer.addEventListener('click', (e) => {
+            const rect = progressContainer.getBoundingClientRect();
+            let pos = e.clientX - rect.left;
+            if (document.documentElement.dir === 'rtl') {
+              pos = rect.right - e.clientX;
+            }
+            const pct = pos / rect.width;
+            vid.currentTime = pct * vid.duration;
+          });
+        }
+
+        if (volSlider) {
+          volSlider.addEventListener('input', (e) => {
+            vid.volume = e.target.value;
+          });
+        }
+
+        if (btnFullscreen) {
+          btnFullscreen.addEventListener('click', () => {
+            if (vid.requestFullscreen) {
+              vid.requestFullscreen();
+            } else if (vid.webkitRequestFullscreen) { /* Safari */
+              vid.webkitRequestFullscreen();
+            } else if (vid.msRequestFullscreen) { /* IE11 */
+              vid.msRequestFullscreen();
+            }
+          });
+        }
+      }
+    });
+  </script>
+</body>
+
+</html>

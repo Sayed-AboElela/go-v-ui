@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO-V Studios | التميز في التصميم المعماري</title>
+    <meta name="description"
+        content="GO-V Studios - حيث يلتقي الابتكار في التصميم بالتميز المعماري. متخصصون في التصميم الداخلي والخارجي، المشاريع السكنية والتجارية.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GO-V Studios | التميز في التصميم المعماري">
+    <meta property="og:description"
+        content="حيث يلتقي الابتكار في التصميم بالتميز المعماري. خدمات معمارية للتصميم الداخلي والخارجي والسكني والتجاري.">
+    <meta property="og:image" content="assets/images/hero-slider-image.png">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="assets/fonts/Ibm/IBMPlexSansArabic-Bold_0.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="assets/images/hero-slider-image.png" as="image">
+
+    <link rel="stylesheet" href="css/custom-glass.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/compat.css">
+</head>
+
+<body class="rtl arabic">
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link sr-only">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- Header (Floating Pill Design) -->
+    <header class="fixed top-0 left-0 w-full z-50 pt-lg transition-all duration-300" data-header>
+        <div class="container flex justify-center">
+            <nav
+                class="navbar backdrop-blur-sm rounded-2xl flex items-center justify-between gap-md md:gap-xl lg:gap-3xl shadow-lg border border-white/10 w-full max-w-6xl">
+                <!-- Logo -->
+                <div class="flex items-center gap-sm">
+                    <img src="assets/images/main-logo.svg" alt="شعار GO-V Studios" />
+                </div>
+
+                <!-- Desktop Menu -->
+                <ul class="menu hide-mobile">
+                    <li class="menu-item current-menu-item"><a href="#home">الرئيسية</a></li>
+                    <li class="menu-item"><a href="about-ar.html">من نحن</a></li>
+                    <li class="menu-item"><a href="services-ar.html">خدماتنا</a></li>
+                    <li class="menu-item"><a href="projects-ar.html">مشاريعنا</a></li>
+                    <li class="menu-item"><a href="contact-us-ar.html">تواصل معنا</a></li>
+                    <li class="menu-item menu-item-dropdown">
+                        <button class="dropdown-toggle flex items-center gap-xs text-white font-bold"
+                            aria-expanded="false" aria-haspopup="true">
+                            اللغة
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">English</a></li>
+                            <li><a href="index-ar.html">العربية</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Social Icons / Mobile Toggle -->
+                <div class="flex items-center gap-lg">
+                    <!-- Socials (Desktop) -->
+                    <div class="flex gap-md hide-mobile">
+                        <a href="#" aria-label="فيسبوك"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/facebook.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="انستغرام"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/instagram.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="لينكد إن"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/linkedin.svg" alt="" aria-hidden="true" />
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="hide-desktop text-white" data-menu-toggle aria-expanded="false"
+                        aria-label="قائمة التنقل">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu Dropdown -->
+            <div class="hide-desktop hidden bg-black/95 absolute top-[calc(var(--space-lg)+80px)] left-0 w-full p-lg shadow-lg border-t border-white/10"
+                data-mobile-menu>
+                <ul class="flex flex-col gap-md text-center">
+                    <li><a href="#home" class="text-lg text-primary">الرئيسية</a></li>
+                    <li><a href="about-ar.html" class="text-lg text-white">من نحن</a></li>
+                    <li><a href="services-ar.html" class="text-lg text-white">خدماتنا</a></li>
+                    <li><a href="projects-ar.html" class="text-lg text-white">مشاريعنا</a></li>
+                    <li><a href="contact-us-ar.html" class="text-lg text-white">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Slider) -->
+    <main id="main-content">
+        <section id="home" class="relative h-screen min-h-[700px] overflow-hidden group">
+            <!-- Slider Container -->
+            <div class="absolute inset-0 transition-transform duration-700 ease-in-out flex" id="hero-slider">
+                <!-- Slide 1 -->
+                <div class="w-full h-full flex-shrink-0 relative" style="flex: 0 0 100%;">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('assets/images/hero-slider-image.png');">
+                        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/90"></div>
+                    </div>
+                    <div class="container relative z-10 h-full flex items-end pb-3xl justify-center">
+                        <!-- Content Card -->
+                        <div
+                            class="bg-white\/5 backdrop-blur-sm rounded-2xl border border-white/10 p-lg w-full max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-lg shimmer-card">
+                            <!-- Right Info (RTL) -->
+                            <div class="text-right">
+                                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-xs font-nexa">شاليه رويال
+                                </h1>
+                                <p class="text-xl text-white font-book mt-md">في المملكة العربية السعودية</p>
+                            </div>
+
+                            <!-- Left Actions (RTL) -->
+                            <div class="flex flex-col items-start gap-md">
+                                <span
+                                    class="main-slider-tag rounded-full transition-colors border border-white/30 uppercase bg-white/5">سكني</span>
+                                <a href="#"
+                                    class="btn main-slider-btn bg-primary text-white px-xl py-sm rounded-full font-bold hover:bg-white hover:text-primary transition-colors min-w-[160px] text-center">عرض
+                                    المشروع</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="w-full h-full flex-shrink-0 relative" style="flex: 0 0 100%;">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('assets/images/hero-slider-image.png');">
+                        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/90"></div>
+                    </div>
+                    <div class="container relative z-10 h-full flex items-end pb-3xl justify-center">
+                        <!-- Content Card -->
+                        <div
+                            class="bg-white\/5 backdrop-blur-sm rounded-2xl border border-white/10 p-lg w-full max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-lg shimmer-card">
+                            <!-- Right Info (RTL) -->
+                            <div class="text-right">
+                                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-xs font-nexa">شاليه رويال 2
+                                </h1>
+                                <p class="text-xl text-white font-book mt-md">في المملكة العربية السعودية 2</p>
+                            </div>
+
+                            <!-- Left Actions (RTL) -->
+                            <div class="flex flex-col items-start gap-md">
+                                <span
+                                    class="main-slider-tag rounded-full transition-colors border border-white/30 uppercase bg-white/5">سكني
+                                    2</span>
+                                <a href="#"
+                                    class="btn main-slider-btn bg-primary text-white px-xl py-sm rounded-full font-bold hover:bg-white hover:text-primary transition-colors min-w-[160px] text-center">عرض
+                                    المشروع 2</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="w-full h-full flex-shrink-0 relative" style="flex: 0 0 100%;">
+                    <div class="absolute inset-0 bg-cover bg-center"
+                        style="background-image: url('assets/images/hero-slider-image.png');">
+                        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/90"></div>
+                    </div>
+                    <div class="container relative z-10 h-full flex items-end pb-3xl justify-center">
+                        <!-- Content Card -->
+                        <div
+                            class="bg-white\/5 backdrop-blur-sm rounded-2xl border border-white/10 p-lg w-full max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-lg shimmer-card">
+                            <!-- Right Info (RTL) -->
+                            <div class="text-right">
+                                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-xs font-nexa">شاليه رويال 3
+                                </h1>
+                                <p class="text-xl text-white font-book mt-md">في المملكة العربية السعودية 3</p>
+                            </div>
+
+                            <!-- Left Actions (RTL) -->
+                            <div class="flex flex-col items-start gap-md">
+                                <span
+                                    class="main-slider-tag rounded-full transition-colors border border-white/30 uppercase bg-white/5">سكني
+                                    3</span>
+                                <a href="#"
+                                    class="btn main-slider-btn bg-primary text-white px-xl py-sm rounded-full font-bold hover:bg-white hover:text-primary transition-colors min-w-[160px] text-center">عرض
+                                    المشروع</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls (Static Overlay) -->
+            <div class="absolute bottom-[2.5rem] left-0 w-full z-20 pointer-events-none">
+                <div class="container flex justify-between items-center px-sm max-w-7xl mx-auto h-[140px]">
+                    <button id="slider-prev" aria-label="الشريحة السابقة"
+                        class="backdrop-blur-sm bg-transparent pointer-events-auto w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all ml-12 md:ml-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <!-- Spacer for the card (visually) -->
+                    <div class="flex-1"></div>
+
+                    <button id="slider-next" aria-label="الشريحة التالية"
+                        class="bg-transparent pointer-events-auto w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all backdrop-blur-sm mr-12 md:mr-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-3xl bg-dark relative overflow-hidden">
+            <!-- Background Elements (Subtle Gradients) -->
+            <div
+                class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none">
+            </div>
+
+            <div class="container relative z-10 about-section">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3xl items-center">
+                    <!-- Text Content -->
+                    <div>
+                        <h2 class=" font-bold text-primary mb-lg">كلمات عنا</h2>
+                        <p class="text-lg text-gray-300 mb-md leading-relaxed font-book">
+                            مرحباً بكم في GO-V Studios، حيث يلتقي الابتكار في التصميم بالتميز المعماري. مع سنوات واسعة
+                            من الخبرة، نحن متخصصون في مجموعة واسعة من الخدمات المعمارية، بما في ذلك التصميم الداخلي
+                            والخارجي، المشاريع السكنية والتجارية، وتنظيم الفعاليات الكبرى.
+                        </p>
+                        <p class="text-lg text-gray-300 mb-xl leading-relaxed font-book">
+                            تبدأ عمليتنا بتطوير المفاهيم، حيث يتم إحياء كل فكرة فريدة من خلال التصيير المتقدم والرسومات
+                            التخطيطية الدقيقة.
+                        </p>
+                        <a href="about-ar.html"
+                            class="btn bg-primary text-white px-xl py-md rounded-full font-medium hover:bg-white hover:text-primary transition-colors inline-block text-center min-w-[200px]">
+                            اعرف المزيد عن Go-V Studios
+                        </a>
+                    </div>
+
+                    <!-- Image/Visual Content -->
+                    <!-- Abstract G Shape or Image -->
+                    <div class="relative overflow-hidden aspect-square flex items-center justify-center p-10">
+                        <img src="assets/images/about-section.svg" alt="عن Go-V Studios"
+                            class="w-full h-full object-contain" loading="lazy" decoding="async">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section class="py-2xl bg-dark partners-section">
+            <div class="container">
+                <h3 class="section-title text-primary text-center mb-xl">شركاؤنا</h3>
+                <div class="partners-slider-wrapper overflow-hidden relative">
+                    <div class="partners-slider flex transition-transform duration-500 ease-out" id="partners-slider">
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-1.png" alt="شريك 1"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-2.png" alt="شريك 2"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-3.png" alt="شريك 3"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-4.png" alt="شريك 4"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-5.png" alt="شريك 5"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-6.png" alt="شريك 6"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class=" relative overflow-hidden stats-section">
+            <!-- <div class="stats-glow"></div> -->
+            <div class="container relative z-10">
+                <div class="glass-panel p-xl py-2xl">
+                    <div class="stats-divider text-center">
+                        <div class="p-lg">
+                            <div class="text-4xl font-bold text-primary font-nexa mb-xs">+400</div>
+                            <p class="stats-title">مشروع</p>
+                        </div>
+                        <div class="p-lg">
+                            <div class="text-4xl font-bold text-primary font-nexa mb-xs">+7</div>
+                            <p class="stats-title">دول</p>
+                        </div>
+                        <div class="p-lg">
+                            <div class="text-4xl font-bold text-primary font-nexa mb-xs">+1,000,000</div>
+                            <p class="stats-title">إطار تم تصييره</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Projects Section -->
+        <section id="projects" class="py-3xl bg-dark">
+            <div class="container">
+                <h2 class="text-3xl font-bold text-primary text-center mb-2xl">أحدث المشاريع</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl">
+                    <!-- Project Card 1 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="تصميم داخلي لمقهى لا مون"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">مقهى لا مون</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                الرياض، المملكة العربية السعودية
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                عرض المشروع
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="تصميم داخلي لمقهى لا مون"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">مقهى لا مون</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                الرياض، المملكة العربية السعودية
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                عرض المشروع
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article
+                        class="project-card glass-panel group relative rounded-lg overflow-hidden border border-white/5">
+                        <div class="product-img">
+                            <img src="assets/images/hero-slider-image.png" alt="تصميم داخلي لمقهى لا مون"
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card-content">
+                            <h3 class="text-xl font-bold text-primary mb-xs">مقهى لا مون</h3>
+                            <p class="text-sm text-gray-300 mb-md flex items-center gap-xs">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-primary">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                الرياض، المملكة العربية السعودية
+                            </p>
+                            <a href="#"
+                                class="btn btn-product bg-primary text-white w-full py-sm rounded-full text-center font-medium hover:bg-white hover:text-primary transition-colors">
+                                عرض المشروع
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section id="contact" class="cta-section py-3xl bg-dark relative overflow-hidden">
+            <div class="stats-glow"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/5 to-transparent pointer-events-none"></div>
+            <div class="container relative z-10 text-center">
+                <h2 class="cta-section-title text-primary mb-lg">لنصنع شيئاً<br>رائعاً معاً.</h2>
+                <p class="cta-section-text mb-2xl mx-auto">
+                    أخبرنا بالتحديات التي تحاول حلها وسنساعدك.
+                </p>
+
+                <a href="mailto:info@go-vstudios.com"
+                    class="cta-section-btn glass-panel inline-flex items-center justify-center glass-pane  w-16 h-16 pointer-events-auto  border border-white/20 transition-all duration-300">
+                    <svg width="16" height="25" viewBox="0 0 16 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M16 21.006L6.928 12.312L15.946 3.618L12.328 0L0.178 11.718V12.852L12.328 24.624L16 21.006Z"
+                            fill="white" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand/Logo -->
+                <div class="footer-brand">
+                    <img src="assets/images/footer-logo.svg" alt="GO-V Studios" class="footer-logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="footer-heading">روابط سريعة</h4>
+                    <div class="footer-links-grid">
+                        <div class="footer-links-col">
+                            <a href="#home">الرئيسية</a>
+                            <a href="about-ar.html">من نحن</a>
+                            <a href="services-ar.html">خدماتنا</a>
+                        </div>
+                        <div class="footer-links-col">
+                            <a href="projects-ar.html">مشاريعنا</a>
+                            <a href="about-ar.html#team">فريقنا</a>
+                            <a href="contact-us-ar.html">تواصل معنا</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">تواصل معنا</h4>
+                    <ul class="footer-contact-list">
+                        <li><span class="contact-label">السعودية :</span> 5546 403 53 966+</li>
+                        <li><span class="contact-label">مصر :</span> 0341 789 111 20+</li>
+                        <li><span class="contact-label">البريد :</span> info@govstudios.com</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-social">
+                    <h4 class="footer-heading">تابعنا</h4>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon" aria-label="فيسبوك">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="انستغرام">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="لينكد إن">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 GO-V Studios | جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+        class="scroll-top-btn btn bg-primary text-white rounded-full fixed hidden z-50 flex items-center justify-center shadow-lg hover:bg-white hover:text-primary transition-colors"
+        data-scroll-top aria-label="العودة للأعلى">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

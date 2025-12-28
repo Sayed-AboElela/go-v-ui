@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | GO-V Studios</title>
+    <meta name="description"
+        content="Learn about GO-V Studios - a multidisciplinary architecture and design firm dedicated to shaping the future of spaces and experiences across the MENA region.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Us | GO-V Studios">
+    <meta property="og:description"
+        content="A multidisciplinary architecture and design firm dedicated to shaping the future of spaces and experiences across the MENA region.">
+    <meta property="og:image" content="assets/images/bg/about-bg.png">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="assets/fonts/nexa/Nexa-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="assets/images/bg/about-bg.png" as="image">
+
+    <link rel="stylesheet" href="css/custom-glass.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/compat.css">
+</head>
+
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+    <!-- Header (Floating Pill Design) -->
+    <header class="fixed top-0 left-0 w-full z-50 pt-lg transition-all duration-300" data-header>
+        <div class="container flex justify-center">
+            <nav
+                class="navbar backdrop-blur-sm rounded-2xl flex items-center justify-between gap-md md:gap-xl lg:gap-3xl shadow-lg border border-white/10 w-full max-w-6xl">
+                <!-- Logo -->
+                <div class="flex items-center gap-sm">
+                    <a href="index.html">
+                        <img src="assets/images/main-logo.svg" alt="GO-V Studios Logo" />
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <ul class="menu hide-mobile">
+                    <li class="menu-item"><a href="index.html">Home</a></li>
+                    <li class="menu-item current-menu-item"><a href="about.html">About Us</a></li>
+                    <li class="menu-item"><a href="services.html">Services</a></li>
+                    <li class="menu-item"><a href="projects.html">Projects</a></li>
+                    <li class="menu-item"><a href="contact-us.html">Contact Us</a></li>
+                    <li class="menu-item menu-item-dropdown">
+                        <button class="dropdown-toggle flex items-center gap-xs text-white font-bold"
+                            aria-expanded="false" aria-haspopup="true">
+                            Language
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">English</a></li>
+                            <li><a href="index-ar.html">العربية</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Social Icons / Mobile Toggle -->
+                <div class="flex items-center gap-lg">
+                    <!-- Socials (Desktop) -->
+                    <div class="flex gap-md hide-mobile">
+                        <a href="#" aria-label="Facebook"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/facebook.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/instagram.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/linkedin.svg" alt="" aria-hidden="true" />
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="hide-desktop text-white" data-menu-toggle aria-expanded="false"
+                        aria-label="Toggle menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu Dropdown -->
+            <div class="hide-desktop hidden bg-black/95 absolute top-[calc(var(--space-lg)+80px)] left-0 w-full p-lg shadow-lg border-t border-white/10"
+                data-mobile-menu>
+                <ul class="flex flex-col gap-md text-center">
+                    <li><a href="index.html" class="text-lg text-white">Home</a></li>
+                    <li><a href="about.html" class="text-lg text-primary">About Us</a></li>
+                    <li><a href="services.html" class="text-lg text-white">Services</a></li>
+                    <li><a href="projects.html" class="text-lg text-white">Projects</a></li>
+                    <li><a href="contact-us.html" class="text-lg text-white">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- About Hero & Mission/Vision Wrapper with Background -->
+        <div class="about-bg-wrapper">
+            <div class="about-bg-image"></div>
+
+            <!-- About Hero Section -->
+            <section class="about-hero">
+                <div class="container relative z-10">
+                    <div class="about-hero-content">
+                        <h1 class="about-hero-title">About Go-V Studios</h1>
+                        <div class="about-hero-underline"></div>
+                        <p class="about-hero-text">
+                            GO-V Studios is a multidisciplinary architecture and design firm dedicated to shaping the
+                            future
+                            of spaces and experiences across the MENA region and beyond. We specialize in architecture,
+                            interior and exterior design, event design, and branding—delivering transformative projects
+                            that
+                            blend creativity, innovation, and cultural authenticity. With a robust portfolio
+                            encompassing
+                            mega projects, luxury resorts, and cultural destinations, we partner with visionary clients
+                            to
+                            create environments that inspire, engage, and redefine modern living. At GO-V Studios, we
+                            believe design is a catalyst for change building tomorrow's landmarks today.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mission & Vision Section -->
+            <section class="mission-vision-section">
+                <div class="container">
+                    <!-- Mission Card -->
+                    <div class="mission-vision-card glass-panel">
+                        <div class="mv-card-content">
+                            <h2 class="mv-card-title">Mission</h2>
+                            <p class="mv-card-text">
+                                We are committed to designing with purpose and passion – integrating innovation,
+                                sustainability, and storytelling into every project. Through strategic partnerships and
+                                a
+                                deep understanding of Saudi Arabia's Vision 2030 and Egypt's growing creative economy,
+                                we
+                                aim to enrich communities, elevate brands, and create timeless, transformative
+                                environments.
+                            </p>
+                        </div>
+                        <div class="mv-card-icon">
+                            <img src="assets/images/icons/mission.svg" alt="Mission Icon">
+                        </div>
+                    </div>
+
+                    <!-- Vision Card -->
+                    <div class="mission-vision-card glass-panel">
+                        <div class="mv-card-content">
+                            <h2 class="mv-card-title">Vision</h2>
+                            <p class="mv-card-text">
+                                To be the leading regional force in architecture and multidisciplinary design, crafting
+                                spaces and experiences that redefine modern living while honoring cultural heritage.
+                            </p>
+                        </div>
+                        <div class="mv-card-icon">
+                            <img src="assets/images/icons/vision.svg" alt="Vision Icon">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Partners Section -->
+        <section class="py-2xl bg-dark partners-section">
+            <div class="container">
+                <h3 class="section-title text-primary text-center mb-xl">Our Partners</h3>
+                <div class="partners-slider-wrapper overflow-hidden relative">
+                    <div class="partners-slider flex transition-transform duration-500 ease-out" id="partners-slider">
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-1.png" alt="Partner 1"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-2.png" alt="Partner 2"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-3.png" alt="Partner 3"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-4.png" alt="Partner 4"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-5.png" alt="Partner 5"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-6.png" alt="Partner 6"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values & Team Wrapper with Background -->
+        <div class="values-team-bg-wrapper">
+            <div class="values-team-bg-image"></div>
+
+            <!-- Values Section -->
+            <section class="values-section">
+                <div class="container">
+                    <h2 class="values-section-title">Our Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">01.</span>
+                            <span class="value-card-title">Company Values</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">02.</span>
+                            <span class="value-card-title">Excellent Service</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">03.</span>
+                            <span class="value-card-title">Collaborative</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">04.</span>
+                            <span class="value-card-title">Design Creativity</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">05.</span>
+                            <span class="value-card-title">Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section id="team" class="team-section">
+                <div class="container">
+                    <h2 class="team-section-title">Meet Our Highly Professional Team</h2>
+
+                    <div class="team-grid">
+                        <!-- Ahmed.H Card -->
+                        <article class="team-card glass-panel">
+                            <div class="team-card-content">
+                                <h3 class="team-card-name">Ahmed.H</h3>
+                                <p class="team-card-role">CEO / Co-founder</p>
+                                <p class="team-card-bio">
+                                    Experienced Projects Manager with a background in architecture engineering
+                                    technologies
+                                    and 6+ years of experience managing creative Technology and Architecture Companies.
+                                    He
+                                    worked on outstanding Mega-projects (Construction, Entertainment Events &
+                                    Technology) in
+                                    Saudi Arabia, Egypt & Mauritius.
+                                </p>
+                            </div>
+                            <div class="team-card-photo">
+                                <img src="assets/images/team/ceo-1.png" alt="Ahmed.H - CEO & Co-founder of GO-V Studios"
+                                    loading="lazy">
+                            </div>
+                        </article>
+
+                        <!-- Mostafa.H Card -->
+                        <article class="team-card glass-panel">
+                            <div class="team-card-content">
+                                <h3 class="team-card-name">Mostafa.H</h3>
+                                <p class="team-card-role">CTO / Co-founder</p>
+                                <p class="team-card-bio">
+                                    Experienced in creative Events design and latest technologies used in architecture,
+                                    visualization, photography and virtual reality solutions. Leadership and team
+                                    management
+                                    skills allowed us to lead in multiple teams in mega projects across the middle east.
+                                </p>
+                            </div>
+                            <div class="team-card-photo">
+                                <img src="assets/images/team/ceo-2.png"
+                                    alt="Mostafa.H - CTO & Co-founder of GO-V Studios" loading="lazy">
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand/Logo -->
+                <div class="footer-brand">
+                    <img src="assets/images/footer-logo.svg" alt="GO-V Studios" class="footer-logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <div class="footer-links-grid">
+                        <div class="footer-links-col">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About Us</a>
+                            <a href="services.html">Services</a>
+                        </div>
+                        <div class="footer-links-col">
+                            <a href="projects.html">Projects</a>
+                            <a href="about.html#team">Team</a>
+                            <a href="contact-us.html">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li><span class="contact-label">KSA :</span> +966 53 403 5546</li>
+                        <li><span class="contact-label">Egypt :</span> +20 111 789 0341</li>
+                        <li><span class="contact-label">Mail :</span> info@govstudios.com</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-social">
+                    <h4 class="footer-heading">Social</h4>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 GO-V Studios | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+        class="scroll-top-btn btn bg-primary text-white rounded-full fixed hidden z-50 flex items-center justify-center shadow-lg hover:bg-white hover:text-primary transition-colors"
+        data-scroll-top aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

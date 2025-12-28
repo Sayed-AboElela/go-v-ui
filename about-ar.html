@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | GO-V Studios</title>
+    <meta name="description"
+        content="تعرف على GO-V Studios - شركة معمارية وتصميم متعددة التخصصات مكرسة لتشكيل مستقبل المساحات والتجارب في منطقة الشرق الأوسط وشمال أفريقيا.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="من نحن | GO-V Studios">
+    <meta property="og:description"
+        content="شركة معمارية وتصميم متعددة التخصصات مكرسة لتشكيل مستقبل المساحات والتجارب في منطقة الشرق الأوسط وشمال أفريقيا.">
+    <meta property="og:image" content="assets/images/bg/about-bg.png">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="assets/fonts/Ibm/IBMPlexSansArabic-Bold_0.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="assets/images/bg/about-bg.png" as="image">
+
+    <link rel="stylesheet" href="css/custom-glass.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/compat.css">
+</head>
+
+<body class="rtl arabic">
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link sr-only">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- Header (Floating Pill Design) -->
+    <header class="fixed top-0 left-0 w-full z-50 pt-lg transition-all duration-300" data-header>
+        <div class="container flex justify-center">
+            <nav
+                class="navbar backdrop-blur-sm rounded-2xl flex items-center justify-between gap-md md:gap-xl lg:gap-3xl shadow-lg border border-white/10 w-full max-w-6xl">
+                <!-- Logo -->
+                <div class="flex items-center gap-sm">
+                    <a href="index-ar.html">
+                        <img src="assets/images/main-logo.svg" alt="شعار GO-V Studios" />
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <ul class="menu hide-mobile">
+                    <li class="menu-item"><a href="index-ar.html">الرئيسية</a></li>
+                    <li class="menu-item current-menu-item"><a href="about-ar.html">من نحن</a></li>
+                    <li class="menu-item"><a href="services-ar.html">خدماتنا</a></li>
+                    <li class="menu-item"><a href="projects-ar.html">مشاريعنا</a></li>
+                    <li class="menu-item"><a href="contact-us-ar.html">تواصل معنا</a></li>
+                    <li class="menu-item menu-item-dropdown">
+                        <button class="dropdown-toggle flex items-center gap-xs text-white font-bold"
+                            aria-expanded="false" aria-haspopup="true">
+                            اللغة
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">English</a></li>
+                            <li><a href="index-ar.html">العربية</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Social Icons / Mobile Toggle -->
+                <div class="flex items-center gap-lg">
+                    <!-- Socials (Desktop) -->
+                    <div class="flex gap-md hide-mobile">
+                        <a href="#" aria-label="فيسبوك"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/facebook.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="انستغرام"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/instagram.svg" alt="" aria-hidden="true" />
+                        </a>
+                        <a href="#" aria-label="لينكد إن"
+                            class="w-8 h-8 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
+                            <img src="assets/images/icons/linkedin.svg" alt="" aria-hidden="true" />
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="hide-desktop text-white" data-menu-toggle aria-expanded="false"
+                        aria-label="قائمة التنقل">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu Dropdown -->
+            <div class="hide-desktop hidden bg-black/95 absolute top-[calc(var(--space-lg)+80px)] left-0 w-full p-lg shadow-lg border-t border-white/10"
+                data-mobile-menu>
+                <ul class="flex flex-col gap-md text-center">
+                    <li><a href="index-ar.html" class="text-lg text-white">الرئيسية</a></li>
+                    <li><a href="about-ar.html" class="text-lg text-primary">من نحن</a></li>
+                    <li><a href="services-ar.html" class="text-lg text-white">خدماتنا</a></li>
+                    <li><a href="projects-ar.html" class="text-lg text-white">مشاريعنا</a></li>
+                    <li><a href="contact-us-ar.html" class="text-lg text-white">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- About Hero & Mission/Vision Wrapper with Background -->
+        <div class="about-bg-wrapper">
+            <div class="about-bg-image"></div>
+
+            <!-- About Hero Section -->
+            <section class="about-hero">
+                <div class="container relative z-10">
+                    <div class="about-hero-content">
+                        <h1 class="about-hero-title">عن Go-V Studios</h1>
+                        <div class="about-hero-underline"></div>
+                        <p class="about-hero-text">
+                            GO-V Studios هي شركة معمارية وتصميم متعددة التخصصات مكرسة لتشكيل مستقبل المساحات
+                            والتجارب في منطقة الشرق الأوسط وشمال أفريقيا وخارجها. نحن متخصصون في الهندسة المعمارية،
+                            التصميم الداخلي والخارجي، تصميم الفعاليات، والعلامات التجارية - نقدم مشاريع تحويلية تمزج
+                            بين الإبداع والابتكار والأصالة الثقافية. مع محفظة قوية تشمل المشاريع الضخمة والمنتجعات
+                            الفاخرة والوجهات الثقافية، نتشارك مع العملاء ذوي الرؤية لإنشاء بيئات تلهم وتشارك وتعيد
+                            تعريف الحياة العصرية. في GO-V Studios، نؤمن بأن التصميم هو محفز للتغيير - نبني معالم
+                            الغد اليوم.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mission & Vision Section -->
+            <section class="mission-vision-section">
+                <div class="container">
+                    <!-- Mission Card -->
+                    <div class="mission-vision-card glass-panel">
+                        <div class="mv-card-content">
+                            <h2 class="mv-card-title">الرسالة</h2>
+                            <p class="mv-card-text">
+                                نحن ملتزمون بالتصميم بهدف وشغف - دمج الابتكار والاستدامة والسرد القصصي في كل مشروع.
+                                من خلال الشراكات الاستراتيجية والفهم العميق لرؤية المملكة العربية السعودية 2030
+                                والاقتصاد الإبداعي المتنامي في مصر، نهدف إلى إثراء المجتمعات ورفع مستوى العلامات
+                                التجارية وإنشاء بيئات خالدة وتحويلية.
+                            </p>
+                        </div>
+                        <div class="mv-card-icon">
+                            <img src="assets/images/icons/mission.svg" alt="أيقونة الرسالة">
+                        </div>
+                    </div>
+
+                    <!-- Vision Card -->
+                    <div class="mission-vision-card glass-panel">
+                        <div class="mv-card-content">
+                            <h2 class="mv-card-title">الرؤية</h2>
+                            <p class="mv-card-text">
+                                أن نكون القوة الإقليمية الرائدة في الهندسة المعمارية والتصميم متعدد التخصصات،
+                                نصمم المساحات والتجارب التي تعيد تعريف الحياة العصرية مع احترام التراث الثقافي.
+                            </p>
+                        </div>
+                        <div class="mv-card-icon">
+                            <img src="assets/images/icons/vision.svg" alt="أيقونة الرؤية">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Partners Section -->
+        <section class="py-2xl bg-dark partners-section">
+            <div class="container">
+                <h3 class="section-title text-primary text-center mb-xl">شركاؤنا</h3>
+                <div class="partners-slider-wrapper overflow-hidden relative">
+                    <div class="partners-slider flex transition-transform duration-500 ease-out" id="partners-slider">
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-1.png" alt="شريك 1"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-2.png" alt="شريك 2"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-3.png" alt="شريك 3"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-4.png" alt="شريك 4"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-5.png" alt="شريك 5"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                        <div class="partners-slide flex-shrink-0 flex items-center justify-center px-lg md:px-xl">
+                            <img src="assets/images/logoipsum-6.png" alt="شريك 6"
+                                class="h-8 md:h-10 opacity-70 hover:opacity-100 transition-opacity" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values & Team Wrapper with Background -->
+        <div class="values-team-bg-wrapper">
+            <div class="values-team-bg-image"></div>
+
+            <!-- Values Section -->
+            <section class="values-section">
+                <div class="container">
+                    <h2 class="values-section-title">قيمنا</h2>
+                    <div class="values-grid">
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">01.</span>
+                            <span class="value-card-title">قيم الشركة</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">02.</span>
+                            <span class="value-card-title">خدمة متميزة</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">03.</span>
+                            <span class="value-card-title">التعاون</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">04.</span>
+                            <span class="value-card-title">إبداع التصميم</span>
+                        </div>
+                        <div class="value-card glass-panel">
+                            <span class="value-card-number">05.</span>
+                            <span class="value-card-title">الابتكار</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section id="team" class="team-section">
+                <div class="container">
+                    <h2 class="team-section-title">تعرف على فريقنا المحترف</h2>
+
+                    <div class="team-grid">
+                        <!-- Ahmed.H Card -->
+                        <article class="team-card glass-panel">
+                            <div class="team-card-content">
+                                <h3 class="team-card-name">أحمد.هـ</h3>
+                                <p class="team-card-role">الرئيس التنفيذي / الشريك المؤسس</p>
+                                <p class="team-card-bio">
+                                    مدير مشاريع ذو خبرة مع خلفية في تقنيات الهندسة المعمارية وأكثر من 6 سنوات من
+                                    الخبرة في إدارة شركات التكنولوجيا والهندسة المعمارية الإبداعية. عمل على مشاريع
+                                    ضخمة متميزة (البناء، فعاليات الترفيه والتكنولوجيا) في المملكة العربية السعودية
+                                    ومصر وموريشيوس.
+                                </p>
+                            </div>
+                            <div class="team-card-photo">
+                                <img src="assets/images/team/ceo-1.png"
+                                    alt="أحمد.هـ - الرئيس التنفيذي والشريك المؤسس لـ GO-V Studios" loading="lazy">
+                            </div>
+                        </article>
+
+                        <!-- Mostafa.H Card -->
+                        <article class="team-card glass-panel">
+                            <div class="team-card-content">
+                                <h3 class="team-card-name">مصطفى.هـ</h3>
+                                <p class="team-card-role">المدير التقني / الشريك المؤسس</p>
+                                <p class="team-card-bio">
+                                    ذو خبرة في تصميم الفعاليات الإبداعية وأحدث التقنيات المستخدمة في الهندسة
+                                    المعمارية والتصوير والواقع الافتراضي. مهارات القيادة وإدارة الفريق مكنتنا من
+                                    قيادة فرق متعددة في مشاريع ضخمة عبر الشرق الأوسط.
+                                </p>
+                            </div>
+                            <div class="team-card-photo">
+                                <img src="assets/images/team/ceo-2.png"
+                                    alt="مصطفى.هـ - المدير التقني والشريك المؤسس لـ GO-V Studios" loading="lazy">
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand/Logo -->
+                <div class="footer-brand">
+                    <img src="assets/images/footer-logo.svg" alt="GO-V Studios" class="footer-logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="footer-heading">روابط سريعة</h4>
+                    <div class="footer-links-grid">
+                        <div class="footer-links-col">
+                            <a href="index-ar.html">الرئيسية</a>
+                            <a href="about-ar.html">من نحن</a>
+                            <a href="services-ar.html">خدماتنا</a>
+                        </div>
+                        <div class="footer-links-col">
+                            <a href="projects-ar.html">مشاريعنا</a>
+                            <a href="about-ar.html#team">فريقنا</a>
+                            <a href="contact-us-ar.html">تواصل معنا</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">تواصل معنا</h4>
+                    <ul class="footer-contact-list">
+                        <li><span class="contact-label">السعودية :</span> 5546 403 53 966+</li>
+                        <li><span class="contact-label">مصر :</span> 0341 789 111 20+</li>
+                        <li><span class="contact-label">البريد :</span> info@govstudios.com</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-social">
+                    <h4 class="footer-heading">تابعنا</h4>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon" aria-label="فيسبوك">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="انستغرام">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="لينكد إن">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 GO-V Studios | جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+        class="scroll-top-btn btn bg-primary text-white rounded-full fixed hidden z-50 flex items-center justify-center shadow-lg hover:bg-white hover:text-primary transition-colors"
+        data-scroll-top aria-label="العودة للأعلى">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
